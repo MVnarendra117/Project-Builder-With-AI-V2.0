@@ -16,13 +16,13 @@ import {
 import { HistoryItem } from "../types";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyByinSghEyWYeagZCURCFx_sEx_d-ju2t0",
-  authDomain: "ai-project-builder-6ec4e.firebaseapp.com",
-  projectId: "ai-project-builder-6ec4e",
-  storageBucket: "ai-project-builder-6ec4e.firebasestorage.app",
-  messagingSenderId: "11147816504",
-  appId: "1:11147816504:web:7c290e528cce354560c0cd",
-  measurementId: "G-YVM8NWW8K6"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: ""
 };
 
 const app = initializeApp(firebaseConfig);
