@@ -69,5 +69,3 @@ This project is a modern Single Page Application (SPA) built with:
 *   **API Key**: Requires a Google Gemini API Key.
 *   **Auth**: Secure user authentication via Firebase.
 
----
-*Built with ❤️ and React.*
