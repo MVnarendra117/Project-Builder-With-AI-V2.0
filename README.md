@@ -58,19 +58,19 @@ DevArchitect acts as a virtual Senior Principal Architect. It generates:
 
 📂 Project Structure
 
-├── src/
-│   ├── components/
-│   │   ├── LandingPage.tsx    # Hero section and feature overview
-│   │   ├── ProjectCard.tsx    # The detailed report display component
-│   │   └── ProjectForm.tsx    # User input for industry and complexity
-│   ├── services/
-│   │   ├── geminiService.ts   # AI logic for Google Gemini API
-│   │   └── firebase.ts        # Firebase initialization and service config
-│   ├── types.ts               # TypeScript interfaces
-│   ├── App.tsx                # Main application state and routing
-│   └── main.tsx               # Entry point
-├── .env.local                 # Environment variables (Git-ignored)
-└── index.html                 # HTML shell
+    ├── src/
+    │   ├── components/
+    │   │   ├── LandingPage.tsx    # Hero section and feature overview
+    │   │   ├── ProjectCard.tsx    # The detailed report display component
+    │   │   └── ProjectForm.tsx    # User input for industry and complexity
+    │   ├── services/
+    │   │   ├── geminiService.ts   # AI logic for Google Gemini API
+    │   │   └── firebase.ts        # Firebase initialization and service config
+    │   ├── types.ts               # TypeScript interfaces
+    │   ├── App.tsx                # Main application state and routing
+    │   └── main.tsx               # Entry point
+    ├── .env.local                 # Environment variables (Git-ignored)
+    └── index.html                 # HTML shell
 
 🔑 Setup & Environment Variables
 
