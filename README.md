@@ -1,71 +1,97 @@
-# DevArchitect - Project Builder
+DevArchitect - Project Builder
 
-**DevArchitect** is an AI-powered platform designed to help engineering students, developers, and hobbyists bridge the gap between theoretical knowledge and real-world engineering. By generating comprehensive technical specifications, it enables users to build high-impact, portfolio-worthy applications.
+DevArchitect is an AI-powered platform designed to help engineering students, developers, and hobbyists bridge the gap between theoretical knowledge and real-world engineering. By generating comprehensive technical specifications, it enables users to build high-impact, portfolio-worthy applications.
 
-## 🚀 The Mission
+🆕 Recent Updates (January 2026)
 
-Many aspiring engineers struggle with the "What should I build?" problem. Simple To-Do lists or weather apps don't demonstrate the complexity required for senior roles. 
+I have recently implemented major architectural upgrades to transform this into a production-ready application:
 
-**DevArchitect** acts as a virtual Senior Principal Architect. It generates:
-*   Real-world problem statements.
-*   Full technical architectures.
-*   Security and risk analyses.
-*   Step-by-step implementation roadmaps.
+   Integrated Firebase Backend: Moved from local state to cloud-based persistence using Firestore.
 
-## ✨ Key Features
+   Added User Authentication: Secure login/signup flow to protect user-generated project history.
 
-*   **AI-Powered Ideation**: Utilizes Google's **Gemini 2.5 Flash** model to generate unique, high-fidelity project specifications.
-*   **Domain Specific**: Tailored suggestions for industries like FinTech, Healthcare, AI/ML, DevOps, Cybersecurity, and more.
-*   **Comprehensive Reports**: Each project includes:
-    *   Challenge & Solution
-    *   Tech Stack & Architecture
-    *   User Personas
-    *   UX Enhancements
-    *   Security & Risk Analysis
-    *   Implementation Roadmap
-*   **History Management**: Cloud-persisted your generated ideas so you can revisit them anytime.
-*   **PDF Export**: Built-in "Print to PDF" functionality to save specifications as documents.
-*   **Responsive Design**: A glassmorphism-inspired UI that works seamlessly on desktop and mobile.
+   Security Hardening: Migrated all API keys to environment variables and implemented singleton patterns for Firebase services.
 
-## 🛠️ Technology Stack
+   Analytics Integration: Added tracking to understand user interactions and improve AI prompt engineering.
 
-This project is a modern Single Page Application (SPA) built with:
+🚀 The Mission
 
-*   **Frontend**: React 19, TypeScript
-*   **Build Tool**: Vite
-*   **Styling**: Pure CSS3 (Custom Variables, Flexbox/Grid, Glassmorphism)
-*   **AI Integration**: Google GenAI SDK (`@google/genai`)
-*   **Icons**: Lucide React
-*   **Backend**: Firebase (Auth & Firestore)
+Many aspiring engineers struggle with the "What should I build?" problem. Simple To-Do lists or weather apps don't demonstrate the complexity required for senior roles.
 
-## 📂 Project Structure
+DevArchitect acts as a virtual Senior Principal Architect. It generates:
 
-```
-├── components/
-│   ├── LandingPage.tsx     # Hero section and feature overview
-│   ├── ProjectCard.tsx     # The detailed report display component
-│   └── ProjectForm.tsx     # User input for industry and complexity
-├── services/
-│   ├── geminiService.ts    # API logic to communicate with Google Gemini
-│   └── firebaseService.ts  # Auth and database management
-├── types.ts                # TypeScript interfaces and Enums
-├── App.tsx                 # Main application state and routing logic
-├── styles.css              # Global styles, variables, and responsive design
-├── index.tsx               # Entry point
-└── index.html              # HTML shell
-```
+   Real-world problem statements.
 
-## ⚙️ How It Works
+   Full technical architectures.
 
-1.  **Landing**: The user is welcomed with a clean interface explaining the tool's value.
-2.  **Selection**: The user selects a target domain (e.g., Cloud & Infrastructure, DevOps) and a complexity level.
-3.  **Generation**: The app sends a structured prompt to the Gemini API, requesting a senior architect-level output.
-4.  **Presentation**: The JSON response is parsed and rendered into a beautiful, interactive "Project Card."
-5.  **Persistence**: Results are saved to Firebase Firestore for cross-device access when logged in.
+   Security and risk analyses.
 
-## 🔒 Security & Privacy
+   Step-by-step implementation roadmaps.
 
-*   **Client-Side Execution**: Most logic runs in the browser.
-*   **API Key**: Requires a Google Gemini API Key.
-*   **Auth**: Secure user authentication via Firebase.
+✨ Key Features
 
+   AI-Powered Ideation: Utilizes Google's Gemini 1.5 Flash model to generate unique, high-fidelity project specifications.
+
+   Firebase Persistence:
+
+   User Authentication: Secure sign-in to keep your project architectures private.
+
+   Cloud Storage: All generated projects are saved to Firestore, allowing you to access your history from any device.
+
+   Domain Specific: Tailored suggestions for industries like FinTech, Healthcare, AI/ML, DevOps, and more.
+
+   PDF Export: Built-in "Print to PDF" functionality to save specifications as professional documents.
+
+   Responsive Design: A modern glassmorphism-inspired UI built for both desktop and mobile.
+
+🛠️ Technology Stack
+
+   Frontend: React 19, TypeScript, Vite
+
+   Styling: Pure CSS3 (Custom Variables, Glassmorphism)
+
+   AI Engine: Google GenAI SDK
+
+   Backend: Firebase (Auth & Firestore)
+
+   Icons: Lucide React
+
+📂 Project Structure
+
+├── src/
+│   ├── components/
+│   │   ├── LandingPage.tsx    # Hero section and feature overview
+│   │   ├── ProjectCard.tsx    # The detailed report display component
+│   │   └── ProjectForm.tsx    # User input for industry and complexity
+│   ├── services/
+│   │   ├── geminiService.ts   # AI logic for Google Gemini API
+│   │   └── firebase.ts        # Firebase initialization and service config
+│   ├── types.ts               # TypeScript interfaces
+│   ├── App.tsx                # Main application state and routing
+│   └── main.tsx               # Entry point
+├── .env.local                 # Environment variables (Git-ignored)
+└── index.html                 # HTML shell
+
+🔑 Setup & Environment Variables
+
+To run this project locally, create a .env.local file in the root directory:
+Code snippet
+
+# Google Gemini API
+VITE_GEMINI_API_KEY=your_gemini_key_here
+
+# Firebase Configuration
+VITE_FIREBASE_API_KEY=your_api_key
+VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=your_project_id
+VITE_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+VITE_FIREBASE_APP_ID=your_app_id
+
+🔒 Security & Privacy
+
+   Client-Side Security: API keys are injected at build time and never hardcoded in the source.
+
+   Data Isolation: Users can only view and edit their own generated projects via Firestore Security Rules.
+
+   Singleton Service Pattern: Prevents memory leaks and multiple redundant connections to Firebase services.
